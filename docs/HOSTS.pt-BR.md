@@ -9,14 +9,14 @@ A lista completa de hosts suportados.
 | Host | Bypasser |
 | ---- | -------- |
 | linkvertise.com | bypass.city, bypass.vip |
-| cuttty.com | bypass.city |
+| cuttty.com | bypass.city, bypass.vip |
 
 ## Bypassers
 
 | Host | Observações |
 | ---- | ----------- |
 | bypass.city | Usado para todos os shortlinks suportados. |
-| bypass.vip | Usado para o linkvertise.com. |
+| bypass.vip | Usado para o linkvertise.com e o cuttty.com. |
 
 ## Hosts finais (destinos)
 
