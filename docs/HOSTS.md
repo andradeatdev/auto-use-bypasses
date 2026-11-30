@@ -1,0 +1,62 @@
+# Supported Hosts
+
+**English** · [Português (BR)](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/HOSTS.pt-BR.md)
+
+The complete list of supported hosts.
+
+## Shortlinks
+
+| Host | Bypasser |
+| ---- | -------- |
+| linkvertise.com | bypass.city, bypass.vip |
+| cuttty.com | bypass.city |
+
+## Bypassers
+
+| Host | Notes |
+| ---- | ----- |
+| bypass.city | Used for all supported shortlinks. |
+| bypass.vip | Used for linkvertise.com. |
+
+## Final hosts (destinations)
+
+When your navigation ends on one of these hosts, the script records which shortlink led there, so the next visit goes straight to the destination.
+
+| Host | Notes |
+| ---- | ----- |
+| send.now | — |
+| 1fichier.com | — |
+| 1024tera.com | — |
+| gdflix.io / gdflix.dev | covers subdomains (`www.gdflix.io`) |
+| mega.nz | — |
+| vik1ngfile.site | — |
+| vikingfile.com | — |
+| pahe.plus | — |
+| filecrypt.cc | — |
+| ouo.io | — |
+| ouo.press | — |
+| rentry.org / rentry.co | — |
+| bzzhr.to | — |
+| pixeldrain.com | — |
+| workupload.com | — |
+| datanodes.to | — |
+| gofile.io | — |
+| mxdrop.click | — |
+| uploadhaven.com | — |
+| flycutlink.com | — |
+| drive.google.com | — |
+| driveseed.org | — |
+| www.mediafire.com | — |
+| hexload.com | — |
+| fileserve.com | — |
+| katfile.com | — |
+| clicknupload.click | — |
+| ddownload.com | — |
+| down.fast-down.com | — |
+| down.mdiaload.com | — |
+| usersdrive.com | — |
+| megaup.net | — |
+| nitroflare.com | — |
+| modsfire.com | — |
+
+- The "shortlink → destination" pairs go to the shared worker cache; nothing else about the visit is sent.
