@@ -2,6 +2,10 @@
 
 **English** · [Português (BR)](https://github.com/andradeatdev/auto-use-bypasses/blob/main/README.pt-BR.md)
 
+[![Install on Greasy Fork](https://img.shields.io/badge/Install-Greasy_Fork-670000?style=flat-square)](https://greasyfork.org/scripts/608183)
+[![Greasy Fork version](https://img.shields.io/greasyfork/v/608183?style=flat-square&label=version)](https://greasyfork.org/scripts/608183)
+[![Greasy Fork installs](https://img.shields.io/greasyfork/dt/608183?style=flat-square&label=installs)](https://greasyfork.org/scripts/608183)
+[![Greasy Fork rating](https://img.shields.io/greasyfork/rating-count/608183?style=flat-square&label=rating)](https://greasyfork.org/scripts/608183)
 [![License](https://img.shields.io/github/license/andradeatdev/auto-use-bypasses?style=flat-square&logo=gnu)](LICENSE)
 [![Supported sources](https://img.shields.io/badge/sources-2%20supported-2EA44F?style=flat-square)](docs/HOSTS.md)
 
