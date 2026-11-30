@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name               City - Auto use bypasses
 // @namespace          https://greasyfork.org/users/821661
-// @version            0.0.1
+// @version            0.0.2
 // @description        Auto-use bypasses (bypass.city and similar bypasses): clicks continue/download buttons, and stores reached destinations on Cloudflare Worker for instant next-time access.
 // @author             hdyzen
 //
