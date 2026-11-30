@@ -29,13 +29,6 @@
 // you may copy, modify and redistribute it only under the GNU General Public
 // License v3. Source and this notice must be kept intact (GPL-3.0, §4–§5).
 
-// Planed bypasses:
-// https://keybypass.net/
-// https://bypass-links.com/
-// https://linkvertise-bypass.com/
-// https://bypass.link/
-// https://unshorten.it/
-
 const safe = {
     run(fn, spec = {}) {
         const { onError = console.error } = spec;
