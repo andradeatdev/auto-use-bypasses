@@ -27,6 +27,8 @@ This userscript automates bypass.city and bypass.vip on supported shortlinks. It
 
 See [HOSTS.md](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/HOSTS.md) for the full list of supported hosts.
 
+Bypass sites under consideration are listed in [HOSTS.md](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/HOSTS.md#planned-bypasses).
+
 ## Bypass cache
 
 The script uses a Cloudflare Worker (`https://shortlinks.zencore.fun`) as a shared cache. When a shortlink has already been bypassed by another user, you go straight to the final URL.

@@ -18,6 +18,20 @@ A lista completa de hosts suportados.
 | bypass.city | Usado para todos os shortlinks suportados. |
 | bypass.vip | Usado para o linkvertise.com e o cuttty.com. |
 
+## Bypasses planejados
+
+Estes sites de bypass estão sendo avaliados para versões futuras. **Ainda não são suportados.**
+
+| Host | Status |
+| ---- | ------ |
+| keybypass.net | Planejado |
+| bypass-links.com | Planejado |
+| linkvertise-bypass.com | Planejado |
+| bypass.link | Planejado |
+| unshorten.it | Planejado |
+
+Quer priorizar algum? Abra uma issue com alguns links desse site.
+
 ## Hosts finais (destinos)
 
 Quando sua navegação termina em um destes hosts, o script registra qual shortlink levou até lá, para que a próxima visita vá direto ao destino.
