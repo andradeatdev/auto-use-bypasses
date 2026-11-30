@@ -409,6 +409,7 @@ bypasses.add("bypass.city", {
 bypasses.add("bypass.vip", {
     supported: {
         "linkvertise.com": /^\/(?:access\/)?\d+\/\w+$/,
+        "cuttty.com": /^\/[A-Za-z0-9_-]{3,}$/,
     },
 
     async continue({ shortlink }) {
