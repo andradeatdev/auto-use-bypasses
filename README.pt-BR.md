@@ -18,6 +18,7 @@
 - [Hosts suportados](#hosts-suportados)
 - [Cache de bypass](#cache-de-bypass)
 - [Privacidade](#privacidade)
+- [Scripts relacionados](#scripts-relacionados)
 - [Limitações](#limitações)
 - [Solução de problemas](#solução-de-problemas)
 - [Reportar problemas / Pedir novo host](#reportar-problemas--pedir-novo-host)
@@ -48,6 +49,10 @@ Os únicos dados compartilhados com o Worker (veja [Cache de bypass](#cache-de-b
 - A URL de destino que sua navegação alcançou.
 
 Nenhum outro dado é enviado. Para desativar, bloqueie `shortlinks.zencore.fun` no seu bloqueador de anúncios.
+
+## Scripts relacionados
+
+- [Auto Continue Links](https://github.com/andradeatdev/auto-continue-shortlinks) — automatiza shortlinks no pahe.ink e sites semelhantes.
 
 ## Limitações
 

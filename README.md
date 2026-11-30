@@ -18,6 +18,7 @@
 - [Supported hosts](#supported-hosts)
 - [Bypass cache](#bypass-cache)
 - [Privacy](#privacy)
+- [Related scripts](#related-scripts)
 - [Limitations](#limitations)
 - [Troubleshooting](#troubleshooting)
 - [Report an issue / request a new host](#report-an-issue--request-a-new-host)
@@ -48,6 +49,10 @@ The only data shared with the Worker (see [Bypass cache](#bypass-cache)) is:
 - The destination URL your navigation reached.
 
 No other data is sent. To opt out, block `shortlinks.zencore.fun` in your ad blocker.
+
+## Related scripts
+
+- [Auto Continue Links](https://github.com/andradeatdev/auto-continue-shortlinks) — automates pahe.ink and similar shortlinks.
 
 ## Limitations
 
