@@ -356,33 +356,40 @@ const bypass = {
 };
 
 const bypasses = {
-    async add(bypasser, options) {
-        if (bypasser === location.hostname) {
-            const search = new URLSearchParams(location.search);
-            if (!search.has("bypass")) return;
+    list: [],
 
-            const bypassParam = search.get("bypass");
-            bypass.run(bypassParam);
+    add(host, options) {
+        this.list.push({ host, path: "/", param: "bypass", ...options });
+    },
 
-            options.continue?.({ shortlink: bypassParam });
-            return;
-        }
+    async exec() {
+        const { hostname, pathname, search, hash } = location;
 
-        const { supported, path = "/" } = options;
-        const { pathname, search, hash } = location;
+        const current = this.list.find(({ host }) => host === hostname);
+        if (current) return this.continue(current);
 
-        for (const [host, re] of Object.entries(supported)) {
-            if (host === location.hostname && re.test(pathname + search + hash)) {
-                if (await bypass.cache(location.href)) return;
+        const candidates = this.list.filter(({ supported }) => supported[hostname]?.test(pathname + search + hash));
+        if (candidates.length === 0) return;
+        if (await bypass.cache(location.href)) return;
 
-                const bypassURL = new URL(path, `https://${bypasser}`);
+        const { host, path, param } = candidates[Math.floor(Math.random() * candidates.length)];
+        const bypassURL = new URL(path, `https://${host}`);
 
-                bypassURL.searchParams.set("bypass", location.href);
-                location.assign(bypassURL.href);
+        bypassURL.searchParams.set(param, location.href);
+        location.assign(bypassURL.href);
+    },
 
-                return;
-            }
-        }
+    async continue({ param, resolve }) {
+        const shortlink = new URLSearchParams(location.search).get(param);
+        if (!shortlink) return;
+
+        const destination = await resolve({ shortlink });
+        if (!destination) return;
+
+        const url = new URL(destination);
+        if (!bypass.trusted(url.hostname)) return;
+
+        bypass.save(shortlink, destination);
     },
 };
 
@@ -393,32 +400,34 @@ bypasses.add("bypass.city", {
         "cuttty.com": /^\/[A-Za-z0-9_-]{3,}$/,
     },
 
-    async continue({ shortlink }) {
-        const link = await dom.find("#open-bypassed-link[href]");
-        bypass.save(shortlink, link.href);
+    async resolve() {
+        const link = await dom.find("a#open-bypassed-link[href]");
+        return link.href;
     },
 });
 
-bypasses.add("bypass.vip", {
-    supported: {
-        "linkvertise.com": /^\/(?:access\/)?\d+\/\w+$/,
-        "cuttty.com": /^\/[A-Za-z0-9_-]{3,}$/,
-    },
+// bypasses.add("bypass.vip", {
+//     supported: {
+//         "linkvertise.com": /^\/(?:access\/)?\d+\/\w+$/,
+//         "cuttty.com": /^\/[A-Za-z0-9_-]{3,}$/,
+//     },
 
-    async continue({ shortlink }) {
-        await safe.sleep(1000);
+//     async resolve({ shortlink }) {
+//         await safe.sleep(1000);
 
-        const { bypassInput, submitButton } = await dom.finds({
-            bypassInput: "#bypassInput",
-            submitButton: "#submitButton",
-        });
+//         const { input, button } = await dom.finds({
+//             input: "#bypassInput",
+//             button: "#submitButton",
+//         });
 
-        bypassInput.value = shortlink;
-        bypassInput.dispatchEvent(new InputEvent("input"));
+//         Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value").set.call(input, shortlink);
+//         input.dispatchEvent(new InputEvent("input", { bubbles: true }));
 
-        submitButton.click();
+//         button.click();
 
-        const link = await dom.find("#popup-body a[href][target='_blank']");
-        bypass.save(shortlink, link.href);
-    },
-});
+//         const link = await dom.find("#popup-body a[href][target='_blank']");
+//         return link.href;
+//     },
+// });
+
+bypasses.exec();
