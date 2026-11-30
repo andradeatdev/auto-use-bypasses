@@ -15,19 +15,19 @@
 
 1. Verifique se o script está ativado no seu gerenciador de userscripts ([Violentmonkey](https://violentmonkey.github.io/) ou Tampermonkey).
 2. Confira se o host está na lista de [hosts suportados](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/HOSTS.pt-BR.md).
-3. Se você usa um bloqueador de anúncios ou extensão de privacidade, tente desativá-la para essa página e veja se há interferência.
+3. Se você usa um bloqueador de anúncios ou extensão de privacidade, desative-a nessa página e tente de novo.
 
 ## Aparece um CAPTCHA
 
-O script **não resolve CAPTCHAs**: você precisa resolvê-las manualmente. Depois de resolver, o script continua sozinho.
+O script **não resolve CAPTCHAs**: você resolve manualmente. Depois disso, ele continua sozinho.
 
 ## A página de bypass para de funcionar
 
-Os sites de bypass podem mudar suas páginas. Se o script não reagir mais no bypass.city ou no bypass.vip, aguarde a próxima atualização ou reporte a URL para que seja verificada.
+Os sites de bypass mudam de página. Se o script não reagir mais no bypass.city ou no bypass.vip, aguarde a próxima atualização ou reporte a URL para verificação.
 
 ## O cache me envia para um destino errado ou quebrado
 
-O cache é compartilhado com outros usuários. Para verificar se ele é a causa, bloqueie `shortlinks.zencore.fun` no seu bloqueador de anúncios e tente o shortlink de novo. Se funcionar sem o cache, [reporte o shortlink](#ainda-não-funciona).
+O cache é compartilhado com outros usuários. Para ver se ele é a causa, bloqueie `shortlinks.zencore.fun` no bloqueador de anúncios e tente o shortlink de novo. Se funcionar sem o cache, [reporte o shortlink](#ainda-não-funciona).
 
 ## Um novo shortlink não funciona
 

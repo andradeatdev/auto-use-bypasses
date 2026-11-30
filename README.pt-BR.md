@@ -26,29 +26,29 @@
 
 ---
 
-Este userscript automatiza o bypass.city e o bypass.vip em shortlinks suportados. Ele segue as etapas do bypass e abre o destino final por você. Funciona com [Violentmonkey](https://violentmonkey.github.io/) e Tampermonkey, e mais hosts serão adicionados com o tempo.
+Este userscript roda o bypass.city e o bypass.vip em shortlinks suportados. Ele segue as etapas do bypass e abre o destino final. Funciona com [Violentmonkey](https://violentmonkey.github.io/) e Tampermonkey. Novos hosts vão ser adicionados com o tempo.
 
 ## Hosts suportados
 
-Veja o [HOSTS.pt-BR.md](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/HOSTS.pt-BR.md) para a lista completa de hosts suportados.
+Veja o [HOSTS.pt-BR.md](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/HOSTS.pt-BR.md) para a lista completa.
 
 Os sites de bypass em avaliação estão em [HOSTS.pt-BR.md](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/HOSTS.pt-BR.md#bypasses-planejados).
 
 ## Cache de bypass
 
-O script usa um Cloudflare Worker (`https://shortlinks.zencore.fun`) como cache compartilhado. Quando um shortlink já foi burlado por outro usuário, você vai direto para a URL final.
+O script usa um Cloudflare Worker (`https://shortlinks.zencore.fun`) como cache compartilhado. Se outra pessoa já chegou ao destino de um shortlink, você vai direto para ele.
 
-- **Leitura:** ao abrir um shortlink suportado (`linkvertise.com`, `cuttty.com`), o script pergunta ao Worker se o destino final já é conhecido. Se for, navega direto para ele.
-- **Escrita:** quando sua navegação chega a um host final de arquivos (`send.now`, `mega.nz`, ...), o script envia ao Worker o shortlink visitado e o destino alcançado, para que visitas futuras ao mesmo shortlink vão direto ao destino.
+- **Leitura:** ao abrir um shortlink suportado (`linkvertise.com`, `cuttty.com`), o script pergunta ao Worker se o destino já é conhecido. Se for, navega até lá.
+- **Escrita:** quando sua navegação chega a um host final de arquivos (`send.now`, `mega.nz`, ...), o script envia ao Worker o shortlink e o destino alcançado. Assim, a próxima visita ao mesmo shortlink vai direto ao destino.
 
 ## Privacidade
 
-Os únicos dados compartilhados com o Worker (veja [Cache de bypass](#cache-de-bypass)) são:
+O Worker recebe apenas duas URLs (veja [Cache de bypass](#cache-de-bypass)):
 
-- A URL do shortlink que você está visitando.
-- A URL de destino que sua navegação alcançou.
+- A URL do shortlink que você abriu.
+- A URL do destino que você alcançou.
 
-Nenhum outro dado é enviado. Para desativar, bloqueie `shortlinks.zencore.fun` no seu bloqueador de anúncios.
+Nada mais é enviado. Para desativar, bloqueie `shortlinks.zencore.fun` no seu bloqueador de anúncios.
 
 ## Scripts relacionados
 
@@ -56,15 +56,15 @@ Nenhum outro dado é enviado. Para desativar, bloqueie `shortlinks.zencore.fun` 
 
 ## Limitações
 
-- Por enquanto, apenas shortlinks de `linkvertise.com` e `cuttty.com` são suportados.
-- Novos shortlinks só são suportados quando os sites de bypass os suportam. O script depende dos bypasses.
-- Este script **não resolve CAPTCHAs**. Você ainda precisa resolvê-las manualmente.
-- Os sites de bypass podem mudar suas páginas, então o script pode parar de funcionar até a próxima atualização.
-- Recomenda-se usar um bloqueador de anúncios, como uBlock Origin ou AdGuard.
+- Por enquanto, só os shortlinks de `linkvertise.com` e `cuttty.com` são suportados.
+- Um shortlink novo funciona só se o bypass.city ou o bypass.vip o suportar. O script segue o que os bypasses fazem.
+- Este script **não resolve CAPTCHAs**. Você resolve manualmente.
+- Os sites de bypass mudam de página de vez em quando. O script pode parar de funcionar até a próxima atualização.
+- Um bloqueador de anúncios como uBlock Origin ou AdGuard ajuda.
 
 ## Solução de problemas
 
-Os problemas mais comuns (script sem efeito, página de bypass sem reação, destino errado vindo do cache) estão no [TROUBLESHOOTING.pt-BR.md](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/TROUBLESHOOTING.pt-BR.md).
+Para script sem efeito, página de bypass sem reação ou destino errado vindo do cache, veja [TROUBLESHOOTING.pt-BR.md](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/TROUBLESHOOTING.pt-BR.md).
 
 ## Reportar problemas / Pedir novo host
 
@@ -73,4 +73,4 @@ Os problemas mais comuns (script sem efeito, página de bypass sem reação, des
 
 ## Licença
 
-**GPL-3.0** — © 2026 hdyzen (andradeatdev). Se você copiar, modificar ou redistribuir este script, deve manter o aviso de copyright e o código-fonte sob a GPL-3.0. Veja [LICENSE](https://github.com/andradeatdev/auto-use-bypasses/blob/main/LICENSE).
+**GPL-3.0** — © 2026 hdyzen (andradeatdev). Cópias, modificações e redistribuições precisam manter o aviso de copyright e ficar sob a GPL-3.0. Veja [LICENSE](https://github.com/andradeatdev/auto-use-bypasses/blob/main/LICENSE).

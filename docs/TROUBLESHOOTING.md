@@ -14,24 +14,24 @@
 ## The script does nothing on a page
 
 1. Make sure the script is enabled in your userscript manager ([Violentmonkey](https://violentmonkey.github.io/) or Tampermonkey).
-2. Check that the host is in the [supported hosts](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/HOSTS.md) list.
-3. If you use an ad blocker or privacy extension, try disabling it for that page to see if it interferes.
+2. Confirm the host is in the [supported hosts](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/HOSTS.md) list.
+3. If you use an ad blocker or privacy extension, disable it for that page and try again.
 
 ## A CAPTCHA appears
 
-The script **does not solve CAPTCHAs**: you need to solve them manually. After you solve it, the script continues on its own.
+The script **doesn't solve CAPTCHAs**: you solve them yourself. Once you do, the script carries on.
 
 ## The bypass page stops working
 
-Bypass sites can change their pages. If the script no longer reacts on bypass.city or bypass.vip, wait for the next update or report the URL so it can be checked.
+Bypass sites change their pages. If the script no longer reacts on bypass.city or bypass.vip, wait for an update or report the URL so it can be checked.
 
 ## The cache sends me to a wrong or broken destination
 
-The cache is shared with other users. To check whether it is the cause, block `shortlinks.zencore.fun` in your ad blocker and try the shortlink again. If it works without the cache, please [report the shortlink](#still-not-working).
+The cache is shared with other users. To see whether it's causing the problem, block `shortlinks.zencore.fun` in your ad blocker and try the shortlink again. If it works without the cache, [report the shortlink](#still-not-working).
 
 ## A new shortlink doesn't work
 
-Only the hosts in [HOSTS.md](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/HOSTS.md) are supported. To request a new one, open an issue with at least 3 links and the steps.
+Only hosts in [HOSTS.md](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/HOSTS.md) are supported. To request a new one, open an issue with at least 3 links and the steps.
 
 ## Still not working?
 

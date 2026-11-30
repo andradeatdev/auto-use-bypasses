@@ -2,7 +2,7 @@
 
 **English** · [Português (BR)](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/HOSTS.pt-BR.md)
 
-The complete list of supported hosts.
+Every host the script supports.
 
 ## Shortlinks
 
@@ -15,12 +15,12 @@ The complete list of supported hosts.
 
 | Host | Notes |
 | ---- | ----- |
-| bypass.city | Used for all supported shortlinks. |
-| bypass.vip | Used for linkvertise.com and cuttty.com. |
+| bypass.city | Handles all supported shortlinks. |
+| bypass.vip | Handles linkvertise.com and cuttty.com. |
 
 ## Planned bypasses
 
-These bypass sites are being considered for a future version. They are **not supported yet**.
+These bypass sites are being considered for a future release. They are **not supported yet**.
 
 | Host | Status |
 | ---- | ------ |
@@ -30,11 +30,11 @@ These bypass sites are being considered for a future version. They are **not sup
 | bypass.link | Planned |
 | unshorten.it | Planned |
 
-Want one of them prioritized? Open an issue with a few links from that site.
+Want one of them first? Open an issue with a few links from that site.
 
 ## Final hosts (destinations)
 
-When your navigation ends on one of these hosts, the script records which shortlink led there, so the next visit goes straight to the destination.
+When you land on one of these hosts, the script saves which shortlink got you there. The next visit goes straight to the destination.
 
 | Host | Notes |
 | ---- | ----- |
@@ -73,4 +73,4 @@ When your navigation ends on one of these hosts, the script records which shortl
 | nitroflare.com | — |
 | modsfire.com | — |
 
-- The "shortlink → destination" pairs go to the shared worker cache; nothing else about the visit is sent.
+- Only the "shortlink → destination" pair goes to the shared cache. Nothing else about the visit is sent.

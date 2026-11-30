@@ -26,29 +26,29 @@
 
 ---
 
-This userscript automates bypass.city and bypass.vip on supported shortlinks. It follows the bypass steps and opens the final destination for you. It works with [Violentmonkey](https://violentmonkey.github.io/) and Tampermonkey, and more hosts will be added over time.
+This userscript runs bypass.city and bypass.vip for supported shortlinks. It follows the bypass steps and opens the final destination. It works with [Violentmonkey](https://violentmonkey.github.io/) and Tampermonkey. New hosts will be added over time.
 
 ## Supported hosts
 
-See [HOSTS.md](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/HOSTS.md) for the full list of supported hosts.
+See [HOSTS.md](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/HOSTS.md) for the full list.
 
-Bypass sites under consideration are listed in [HOSTS.md](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/HOSTS.md#planned-bypasses).
+Bypass sites being considered for support are in [HOSTS.md](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/HOSTS.md#planned-bypasses).
 
 ## Bypass cache
 
-The script uses a Cloudflare Worker (`https://shortlinks.zencore.fun`) as a shared cache. When a shortlink has already been bypassed by another user, you go straight to the final URL.
+The script uses a Cloudflare Worker (`https://shortlinks.zencore.fun`) as a shared cache. If another user has already reached the destination through a shortlink, you go straight there.
 
-- **Reading:** when you open a supported shortlink (`linkvertise.com`, `cuttty.com`), the script asks the Worker whether the final destination is already known. If it is, the script navigates straight there.
-- **Writing:** when your navigation reaches a final file host (`send.now`, `mega.nz`, ...), the script sends the shortlink you visited and the destination you reached to the Worker, so later visits to the same shortlink go directly to the destination.
+- **Reading:** when you open a supported shortlink (`linkvertise.com`, `cuttty.com`), the script asks the Worker whether the destination is known. If it is, it navigates there.
+- **Writing:** when you land on a final file host (`send.now`, `mega.nz`, ...), the script sends the shortlink and its destination to the Worker. The next visit to that shortlink can then skip the page.
 
 ## Privacy
 
-The only data shared with the Worker (see [Bypass cache](#bypass-cache)) is:
+The Worker only gets two URLs (see [Bypass cache](#bypass-cache)):
 
-- The shortlink URL you are visiting.
-- The destination URL your navigation reached.
+- The shortlink you opened.
+- The destination you reached.
 
-No other data is sent. To opt out, block `shortlinks.zencore.fun` in your ad blocker.
+Nothing else is sent. To opt out, block `shortlinks.zencore.fun` in your ad blocker.
 
 ## Related scripts
 
@@ -56,15 +56,15 @@ No other data is sent. To opt out, block `shortlinks.zencore.fun` in your ad blo
 
 ## Limitations
 
-- Only `linkvertise.com` and `cuttty.com` shortlinks are supported for now.
-- New shortlinks are only supported when the bypass sites support them. The script depends on the bypasses.
-- This script **does not solve CAPTCHAs**. You still need to solve them manually.
-- Bypass sites can change their pages, so the script may stop working until the next update.
-- Using an ad blocker such as uBlock Origin or AdGuard is recommended.
+- For now, only `linkvertise.com` and `cuttty.com` shortlinks are supported.
+- A new shortlink works only if bypass.city or bypass.vip handles it. This script follows their lead.
+- This script **doesn't solve CAPTCHAs**. You solve them yourself.
+- Bypass sites change their pages from time to time. The script may stop working until the next update.
+- An ad blocker such as uBlock Origin or AdGuard helps.
 
 ## Troubleshooting
 
-Common problems (script not doing anything, bypass page not reacting, wrong destination from the cache) are in [TROUBLESHOOTING.md](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/TROUBLESHOOTING.md).
+For a script that does nothing, a bypass page that doesn't react or a bad destination from the cache, see [TROUBLESHOOTING.md](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/TROUBLESHOOTING.md).
 
 ## Report an issue / request a new host
 
@@ -73,4 +73,4 @@ Common problems (script not doing anything, bypass page not reacting, wrong dest
 
 ## License
 
-**GPL-3.0** — © 2026 hdyzen (andradeatdev). If you copy, modify or redistribute this script, you must keep the copyright notice and the source code under GPL-3.0. See [LICENSE](https://github.com/andradeatdev/auto-use-bypasses/blob/main/LICENSE).
+**GPL-3.0** — © 2026 hdyzen (andradeatdev). Copies, modifications and redistributions must keep the copyright notice and stay under GPL-3.0. See [LICENSE](https://github.com/andradeatdev/auto-use-bypasses/blob/main/LICENSE).

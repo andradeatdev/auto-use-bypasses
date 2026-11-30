@@ -2,7 +2,7 @@
 
 [English](https://github.com/andradeatdev/auto-use-bypasses/blob/main/docs/HOSTS.md) · **Português (BR)**
 
-A lista completa de hosts suportados.
+Todos os hosts suportados pelo script.
 
 ## Shortlinks
 
@@ -15,12 +15,12 @@ A lista completa de hosts suportados.
 
 | Host | Observações |
 | ---- | ----------- |
-| bypass.city | Usado para todos os shortlinks suportados. |
-| bypass.vip | Usado para o linkvertise.com e o cuttty.com. |
+| bypass.city | Cuida de todos os shortlinks suportados. |
+| bypass.vip | Cuida do linkvertise.com e do cuttty.com. |
 
 ## Bypasses planejados
 
-Estes sites de bypass estão sendo avaliados para versões futuras. **Ainda não são suportados.**
+Estes sites de bypass estão em avaliação para versões futuras. **Ainda não são suportados.**
 
 | Host | Status |
 | ---- | ------ |
@@ -34,7 +34,7 @@ Quer priorizar algum? Abra uma issue com alguns links desse site.
 
 ## Hosts finais (destinos)
 
-Quando sua navegação termina em um destes hosts, o script registra qual shortlink levou até lá, para que a próxima visita vá direto ao destino.
+Quando você chega a um destes hosts, o script salva qual shortlink levou até lá. Na próxima visita, você vai direto ao destino.
 
 | Host | Observações |
 | ---- | ----------- |
@@ -73,4 +73,4 @@ Quando sua navegação termina em um destes hosts, o script registra qual shortl
 | nitroflare.com | — |
 | modsfire.com | — |
 
-- Os pares "shortlink → destino" vão para o cache compartilhado do Worker; nada mais sobre a visita é enviado.
+- Vai para o cache compartilhado só o par "shortlink → destino". Nada mais da visita é enviado.
