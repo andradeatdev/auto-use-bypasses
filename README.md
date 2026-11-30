@@ -57,6 +57,7 @@ No other data is sent. To opt out, block `shortlinks.zencore.fun` in your ad blo
 ## Limitations
 
 - Only `linkvertise.com` and `cuttty.com` shortlinks are supported for now.
+- New shortlinks are only supported when the bypass sites support them. The script depends on the bypasses.
 - This script **does not solve CAPTCHAs**. You still need to solve them manually.
 - Bypass sites can change their pages, so the script may stop working until the next update.
 - Using an ad blocker such as uBlock Origin or AdGuard is recommended.

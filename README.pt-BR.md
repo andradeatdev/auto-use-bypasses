@@ -57,6 +57,7 @@ Nenhum outro dado é enviado. Para desativar, bloqueie `shortlinks.zencore.fun` 
 ## Limitações
 
 - Por enquanto, apenas shortlinks de `linkvertise.com` e `cuttty.com` são suportados.
+- Novos shortlinks só são suportados quando os sites de bypass os suportam. O script depende dos bypasses.
 - Este script **não resolve CAPTCHAs**. Você ainda precisa resolvê-las manualmente.
 - Os sites de bypass podem mudar suas páginas, então o script pode parar de funcionar até a próxima atualização.
 - Recomenda-se usar um bloqueador de anúncios, como uBlock Origin ou AdGuard.
