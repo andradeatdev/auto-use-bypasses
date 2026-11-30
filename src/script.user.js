@@ -11,6 +11,8 @@
 // 
 // From: Shortlinks
 // @match              https://linkvertise.com/*
+// @match              https://bstshrt.com/*
+// @match              https://boostylink.com/*
 // @match              https://cuttty.com/*
 //
 // @run-at             document-start
@@ -398,6 +400,8 @@ bypasses.add("bypass.city", {
     supported: {
         "linkvertise.com": /^\/(?:access\/)?\d+\/\w+$/,
         "cuttty.com": /^\/[A-Za-z0-9_-]{3,}$/,
+        "bstshrt.com": /^\/u\/[A-Za-z0-9_-]{3,}$/,
+        "boostylink.com": /^\/[A-Za-z0-9_-]{3,}$/,
     },
 
     async resolve() {
