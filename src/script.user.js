@@ -13,7 +13,15 @@
 // @match              https://linkvertise.com/*
 // @match              https://bstshrt.com/*
 // @match              https://boostylink.com/*
+// @match              https://bstlar.com/*
+// @match              !https://mavenlinks.vip/*
+// @match              !https://razlinks.com/*
+// @match              https://vplink.in/*
 // @match              https://cuttty.com/*
+// @match              https://exe.io/*
+// @match              https://exeygo.com/*
+// @match              https://shrinkme.click/*
+// @match              https://rekonise.com/*
 //
 // @run-at             document-start
 // @icon               https://www.google.com/s2/favicons?domain=bypass.city
@@ -399,9 +407,15 @@ bypasses.add("bypass.city", {
     path: "/bypass",
     supported: {
         "linkvertise.com": /^\/(?:access\/)?\d+\/\w+$/,
-        "cuttty.com": /^\/[A-Za-z0-9_-]{3,}$/,
         "bstshrt.com": /^\/u\/[A-Za-z0-9_-]{3,}$/,
         "boostylink.com": /^\/[A-Za-z0-9_-]{3,}$/,
+        "bstlar.com": /^\/\w+\/\w+$/,
+        "vplink.in": /^\/[A-Za-z0-9_-]{3,}$/,
+        "cuttty.com": /^\/[A-Za-z0-9_-]{3,}$/,
+        "exe.io": /^\/[A-Za-z0-9_-]{3,}$/,
+        "exeygo.com": /^\/[A-Za-z0-9_-]{3,}$/,
+        "shrinkme.click": /^\/[A-Za-z0-9_-]{3,}$/,
+        "rekonise.com": /^\/[A-Za-z0-9_-]{3,}$/,
     },
 
     async resolve() {
