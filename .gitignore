@@ -43,6 +43,8 @@ AGENTS.md
 
 # Local only
 docs_internal/
+scripts/
+TEST_LINKS.md
 
 # Git worktrees (isolated refactor workspaces)
 .worktrees/
