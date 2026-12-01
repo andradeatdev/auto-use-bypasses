@@ -29,6 +29,8 @@ Estes sites de bypass estão em avaliação para versões futuras. **Ainda não 
 | linkvertise-bypass.com | Planejado |
 | bypass.link | Planejado |
 | unshorten.it | Planejado |
+| izen.lol | Planejado |
+| rip.linkvertise.lol | Planejado |
 
 Quer priorizar algum? Abra uma issue com alguns links desse site.
 

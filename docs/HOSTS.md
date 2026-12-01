@@ -29,6 +29,8 @@ These bypass sites are being considered for a future release. They are **not sup
 | linkvertise-bypass.com | Planned |
 | bypass.link | Planned |
 | unshorten.it | Planned |
+| izen.lol | Planned |
+| rip.linkvertise.lol | Planned |
 
 Want one of them first? Open an issue with a few links from that site.
 
