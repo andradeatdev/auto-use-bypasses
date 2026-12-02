@@ -14,8 +14,6 @@
 // @match              https://bstshrt.com/*
 // @match              https://boostylink.com/*
 // @match              https://bstlar.com/*
-// @match              !https://mavenlinks.vip/*
-// @match              !https://razlinks.com/*
 // @match              https://vplink.in/*
 // @match              https://cuttty.com/*
 // @match              https://exe.io/*
