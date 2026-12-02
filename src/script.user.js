@@ -20,6 +20,7 @@
 // @match              https://exeygo.com/*
 // @match              https://shrinkme.click/*
 // @match              https://rekonise.com/*
+// @match              https://links.lootlabs.gg/*
 //
 // @run-at             document-start
 // @icon               https://www.google.com/s2/favicons?domain=bypass.city
@@ -414,6 +415,7 @@ bypasses.add("bypass.city", {
         "exeygo.com": /^\/[A-Za-z0-9_-]{3,}$/,
         "shrinkme.click": /^\/[A-Za-z0-9_-]{3,}$/,
         "rekonise.com": /^\/[A-Za-z0-9_-]{3,}$/,
+        "links.lootlabs.gg": /^\/s\?[A-Za-z0-9_-]{3,}$/,
     },
 
     async resolve() {
