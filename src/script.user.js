@@ -304,6 +304,15 @@ const bypass = {
         "megaup.net",
         "nitroflare.com",
         "modsfire.com",
+        "controlc.com",
+        "telegra.ph",
+        "filedm.com",
+        /^(?:www\.)?dropbox.com$/,
+        /^(?:new4.)?filepress.lat$/,
+        /^(?:www.)?linkbox.fun$/,
+        "link-center.net",
+        "linkvertise.com",
+        "pastebin.com",
     ],
 
     run(href) {
